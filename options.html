@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Tab Switcher – Settings</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+
+<body>
+  <main>
+    <h1>Tab Switcher settings</h1>
+
+    <section class="panel">
+      <h2>Keyboard shortcuts</h2>
+      <div class="shortcut-list">
+        <div class="shortcut-row">
+          <div>
+            <div class="shortcut-label">Open the switcher</div>
+            <div class="shortcut-sub">Listed in Chrome as “Activate the extension”</div>
+          </div>
+          <span class="shortcut-keys" data-command="_execute_action">…</span>
+        </div>
+        <div class="shortcut-row">
+          <div>
+            <div class="shortcut-label">Jump to previous tab</div>
+            <div class="shortcut-sub">Listed in Chrome as “Switch to previous tab”</div>
+          </div>
+          <span class="shortcut-keys" data-command="switch-to-previous">…</span>
+        </div>
+      </div>
+      <p id="warning" class="warning" hidden>
+        ⚠️ A shortcut isn't assigned — the default may be taken by another extension.
+        Follow the steps below to set one.
+      </p>
+      <button id="change" type="button">Change shortcuts…</button>
+
+      <h3>How to change a shortcut</h3>
+      <ol class="steps">
+        <li>Click <strong>Change shortcuts…</strong> above. Chrome's shortcut page opens.</li>
+        <li>Find <strong>Tab Switcher</strong> and click the <strong>✎ pencil</strong> next to the shortcut.</li>
+        <li>Press your new key combination. It saves automatically.</li>
+        <li>Come back to this tab. The shortcuts above update on their own.</li>
+      </ol>
+      <p class="tip">
+        💡 Shortcuts must include <kbd>Ctrl</kbd> or <kbd>Alt</kbd>
+        (<kbd>⌘ Cmd</kbd> or <kbd>⌥ Option</kbd> on macOS).
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Usage</h2>
+      <ul>
+        <li>Click the toolbar icon or press the shortcut to open the switcher.
+        </li>
+        <li>Use <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> or
+          <kbd>Tab</kbd> to move, <kbd>Enter</kbd> / <kbd>Space</kbd> to switch.
+        </li>
+        <li>Start typing to filter tabs by title or URL.</li>
+        <li><kbd>Esc</kbd> or clicking outside closes the switcher.</li>
+        <li><kbd>Del</kbd> or the <strong>×</strong> button on a preview closes that tab
+          (on macOS, <kbd>delete</kbd> works when the filter box is empty).</li>
+        <li>
+          Previews are captured when a tab is visible. Tabs you haven't visited
+          since Chrome started
+          (or since installing) show their icon until you visit them. Restricted
+          pages such as
+          <code>chrome://</code> pages and the Web Store can't be captured.
+        </li>
+      </ul>
+    </section>
+  </main>
+  <script src="shortcut.js"></script>
+  <script src="options.js"></script>
+</body>
+
+</html>

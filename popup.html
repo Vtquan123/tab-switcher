@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tab Switcher</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <input
+        id="search"
+        type="text"
+        placeholder="Type to filter tabs…"
+        autocomplete="off"
+        spellcheck="false"
+        aria-label="Filter tabs"
+      />
+      <span id="count" class="count"></span>
+      <button id="settings" class="icon-btn" title="Settings" aria-label="Settings">⚙</button>
+    </header>
+    <main id="grid" class="grid" role="listbox" aria-label="Open tabs"></main>
+    <p id="empty" class="empty" hidden>No matching tabs</p>
+    <footer class="hints">
+      <span><kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd><kbd>↓</kbd> navigate</span>
+      <span><kbd>Enter</kbd>/<kbd>Space</kbd> switch</span>
+      <span><kbd>Del</kbd> close tab</span>
+      <span><kbd>Esc</kbd> exit</span>
+      <span id="shortcut-hint"></span>
+    </footer>
+    <script src="shortcut.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
